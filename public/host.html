@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Texas Hold'em Host</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div id="join-code">Join Code: ABCD</div>
+  <h1>Texas Hold'em Host</h1>
+  <div id="host-info">
+    <div id="currentPlayer">Current Player: None</div>
+  </div>
+  <div id="table-board">
+    <div id="table-ellipse">
+      <div id="host-pot">Pot: <span id="pot">0</span></div>
+      <div id="deck-stack"></div>
+      <div id="community-area">
+        <div id="community"></div>
+        <div id="winner-display"></div>
+      </div>
+    </div>
+    <div id="player-seats"></div>
+  </div>
+  <div id="next-hand-countdown"></div>
+  <button id="start">Start Game</button>
+  <button id="restart">Restart Game</button>
+  <script src="/socket.io/socket.io.js"></script>
+  <script src="host.js"></script>
+</body>
+</html>

@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Texas Hold'em Player</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <h1>Texas Hold'em Player</h1>
+  <div id="join">
+    <input id="code" placeholder="Enter code (ABCD)" maxlength="4">
+    <input id="name" placeholder="Enter your name">
+    <button id="joinBtn">Join Game</button>
+    <div id="joinError"></div>
+  </div>
+  <div id="game" style="display: none;">
+    <div id="community-cards-section">
+      <div id="community-cards">
+        <div class="card community-card empty-slot"></div>
+        <div class="card community-card empty-slot"></div>
+        <div class="card community-card empty-slot"></div>
+        <div class="card community-card empty-slot"></div>
+        <div class="card community-card empty-slot"></div>
+      </div>
+    </div>
+    <div id="cards"></div>
+    <label class="hide-cards-toggle">
+      <input id="hideCards" type="checkbox">
+      Hide my cards
+    </label>
+    <div id="handDescription"></div>
+    <div id="winner-announcement"></div>
+    <div id="chips"></div>
+    <div id="actions"></div>
+  </div>
+  <script src="/socket.io/socket.io.js"></script>
+  <script src="player.js"></script>
+</body>
+</html>
